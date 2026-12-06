@@ -90,7 +90,7 @@ body {
             rgba(11, 17, 32, 0.70) 45%,
             rgba(49, 46, 129, 0.25) 100%
         ),
-        url("./images/hero-background.jpg");
+        url("hero-background.jpg");
 
     background-size: cover;
     background-position: center;
